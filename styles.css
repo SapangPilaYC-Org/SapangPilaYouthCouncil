@@ -11,3 +11,104 @@
 @media(max-width:1000px){.primary-nav{gap:12px}.primary-nav a{font-size:.72rem}.brand{min-width:220px}.quick-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:760px){.container{width:min(var(--max),calc(100% - 32px))}.topline-inner span:last-child{display:none}.header-main{min-height:76px}.menu-toggle{display:block;cursor:pointer}.primary-nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;padding:12px 22px 20px;box-shadow:0 12px 18px #102b1718;align-items:stretch;flex-direction:column;gap:0}.primary-nav.open{display:flex}.primary-nav a{padding:11px 0;border-bottom:1px solid var(--line);font-size:.82rem}.hero{min-height:500px}.hero-content{padding:75px 0 95px}.hero-lead{font-size:.95rem}.section-space{padding:65px 0}.intro-grid,.about-grid,.transparency-grid{grid-template-columns:1fr;gap:30px}.about-panel{min-height:320px}.org-grid,.program-grid{grid-template-columns:1fr 1fr}.footer-grid{grid-template-columns:1fr 1fr;gap:30px}.footer-grid>div:first-child{grid-column:1/-1}.involve-inner{align-items:flex-start;flex-direction:column}.news-placeholder{grid-template-columns:75px 1fr}.news-mark{display:none}}
 @media(max-width:480px){.brand{min-width:0}.brand-mark{height:45px;width:45px}.brand-copy strong{font-size:.68rem}.brand-copy span{font-size:.63rem}.quick-grid,.org-grid,.program-grid{grid-template-columns:1fr}.quick-card{min-height:0}.values{gap:22px}.news-placeholder{padding:17px;gap:12px}.news-placeholder h3{font-size:1.1rem}.footer-grid{grid-template-columns:1fr}.footer-grid>div:first-child{grid-column:auto}.footer-bottom .container{flex-direction:column;gap:5px}.hero h1{font-size:2.6rem}}
+
+
+/* SPYC earth-tone identity refresh — inspired by the council's circular emblem */
+:root{
+  --green:#76583f;
+  --green-2:#92704f;
+  --green-3:#eadcc8;
+  --ink:#211b17;
+  --muted:#70665c;
+  --paper:#fbf7f0;
+  --soft:#f1e9dd;
+  --line:#d9c9b5;
+  --gold:#b18a5e;
+  --max:1160px;
+}
+body{background:var(--paper);color:var(--ink)}
+.topline{background:#211b17;color:#eadcc8}
+.site-header{background:#fbf7f0;box-shadow:0 3px 18px #211b1714}
+.brand-logo{width:58px;height:58px;object-fit:contain;border-radius:50%;flex:0 0 auto}
+.brand-copy strong{color:#493627}
+.brand-copy span{color:#77695c}
+.primary-nav a{color:#3c332b}
+.primary-nav a:hover,.primary-nav a:focus{color:#92704f}
+.menu-toggle span{background:#493627}
+.hero{
+  background:
+    radial-gradient(circle at 82% 48%, transparent 0 135px, #d9bd9830 136px 138px, transparent 139px 175px, #d9bd9820 176px 178px, transparent 179px),
+    linear-gradient(112deg,#211b17 0%,#493627 62%,#76583f 100%);
+  color:#fbf7f0;
+}
+.hero-pattern{
+  opacity:.2;
+  background-image:
+    linear-gradient(45deg,transparent 46%,#eadcc8 47%,#eadcc8 49%,transparent 50%),
+    linear-gradient(-45deg,transparent 46%,#eadcc8 47%,#eadcc8 49%,transparent 50%);
+  background-size:42px 42px;
+  mask-image:linear-gradient(90deg,transparent,#000 25%,#000);
+}
+.eyebrow{color:#92704f}
+.eyebrow.light{color:#eadcc8}
+.hero h1 span{color:#d9bd98}
+.hero-lead{color:#f1e9dd}
+.button-light{background:#eadcc8;color:#211b17}
+.button-light:hover{background:#fbf7f0}
+.button-outline{border-color:#d9bd98;color:#fbf7f0}
+.button-outline:hover{background:#ffffff18}
+.hero-footer{border-top-color:#eadcc850;color:#eadcc8}
+.section-space h2{color:#493627}
+.intro-grid p:not(.eyebrow){color:var(--muted)}
+.text-link{color:#76583f}
+.quick-links,.organization-section,.transparency-section{background:#f1e9dd}
+.quick-card{background:#fbf7f0;border-color:#d9c9b5}
+.quick-card:hover{border-color:#92704f}
+.card-icon{background:#eadcc8;color:#493627;border:1px solid #d9c9b5}
+.quick-card h3,.org-card h3,.news-placeholder h3{color:#493627}
+.quick-card p,.org-card p,.news-placeholder p{color:#70665c}
+.arrow{color:#76583f}
+.about-panel{
+  background:
+    radial-gradient(circle at 50% 50%,transparent 0 92px,#eadcc855 93px 95px,transparent 96px 125px,#eadcc833 126px 128px,transparent 129px),
+    repeating-linear-gradient(45deg,#493627 0 12px,#57412f 12px 24px);
+  color:#fbf7f0;
+  border:1px solid #92704f;
+}
+.about-panel:after{border-color:#eadcc855;box-shadow:0 0 0 35px #eadcc812,0 0 0 70px #eadcc80a}
+.panel-subtitle{color:#eadcc8}
+.values{border-color:#d9c9b5}
+.values strong{color:#92704f}
+.org-card{background:#fbf7f0;border-color:#d9c9b5;border-top-color:#92704f}
+.org-number{color:#b18a5e}
+.programs-section{background:#493627;color:#fbf7f0}
+.programs-section .section-lead{color:#eadcc8}
+.program-card{background:#ffffff0b;border-color:#d9bd9850}
+.program-tag{color:#d9bd98}
+.program-card h3{color:#fbf7f0}
+.program-card p{color:#eadcc8}
+.light-note{color:#d9bd98!important}
+.news-section{background:#fbf7f0}
+.news-placeholder{border-color:#d9c9b5}
+.news-date{background:#eadcc8;color:#493627}
+.news-mark{color:#b18a5e}
+.document-list{background:#fbf7f0;border-color:#d9c9b5}
+.document-item{border-color:#d9c9b5}
+.doc-icon{background:#eadcc8;color:#493627}
+.document-item strong,.doc-arrow{color:#493627}
+.document-item small{color:#70665c}
+.involve-section{background:#76583f;color:#fbf7f0}
+.involve-inner p:not(.eyebrow){color:#f1e9dd}
+.site-footer{background:#211b17;color:#eadcc8}
+.footer-brand .brand-copy strong{color:#fbf7f0}
+.footer-brand .brand-copy span{color:#d9bd98}
+.footer-description,.footer-grid p{color:#d9bd98}
+.footer-grid h3{color:#fbf7f0}
+.footer-grid>div>a:not(.brand){color:#eadcc8}
+.footer-edit{color:#d9bd98!important}
+.footer-bottom{border-top-color:#eadcc830;color:#c8b49b}
+@media(max-width:760px){
+  .primary-nav{background:#fbf7f0;box-shadow:0 12px 18px #211b1718}
+  .primary-nav a{border-bottom-color:#d9c9b5}
+}
+@media(max-width:480px){.brand-logo{width:48px;height:48px}}
