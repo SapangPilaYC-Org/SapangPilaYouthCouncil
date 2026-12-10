@@ -6,7 +6,7 @@
 .about-intro-grid{display:grid;grid-template-columns:.72fr 1.28fr;gap:48px;align-items:stretch}
 .about-est-year{background:linear-gradient(145deg,#123d29,#236441);color:#fff;padding:34px;display:flex;flex-direction:column;justify-content:center;min-height:330px}
 .est-label,.est-caption{font-size:.68rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:#d8e9dc}
-.about-est-year strong{font:clamp(4.5rem,9vw,7rem)/1 Georgia,serif;color:#d8e9d9;margin:16px 0 8px}
+.about-est-year strong{font:clamp(4.5rem,9vw,7rem)/1 Georgia,serif;color:#d8bd83;margin:16px 0 8px}
 .est-rule{width:54px;height:2px;background:#c7a65a;margin:20px 0}
 .about-est-year p{font-size:.86rem;line-height:1.8;color:#f1f7f2;margin:0}
 .about-who{align-self:center}
