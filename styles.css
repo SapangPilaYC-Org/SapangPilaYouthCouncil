@@ -143,3 +143,277 @@ body{background:var(--paper);color:var(--ink)}
 @media(max-width:900px){.org-branches{grid-template-columns:1fr}.admin-grid,.legislative-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:650px){.executive-grid,.admin-grid,.legislative-grid{grid-template-columns:1fr 1fr}.executive-level{padding:18px}.org-body-panel{padding:16px}.officer-card{align-items:flex-start;flex-direction:column}.photo-placeholder{width:100%;height:110px;flex-basis:auto}}
 @media(max-width:420px){.executive-grid,.admin-grid,.legislative-grid{grid-template-columns:1fr}.officer-card{flex-direction:row;align-items:center}.photo-placeholder{width:72px;height:82px;flex:0 0 72px}}
+
+.spyc-hero {
+  position: relative;
+  overflow: hidden;
+  background: #f3eee4;
+  color: #34271d;
+  padding: 85px 6% 45px;
+  min-height: 680px;
+}
+
+.spyc-hero::before {
+  content: "SPYC";
+  position: absolute;
+  right: -25px;
+  top: 20px;
+  font: 900 clamp(9rem, 22vw, 20rem)/1 Arial, sans-serif;
+  color: rgba(73, 51, 33, 0.035);
+  pointer-events: none;
+}
+
+.spyc-hero-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.spyc-hero-copy {
+  position: relative;
+  z-index: 2;
+}
+
+.spyc-hero-label {
+  display: inline-block;
+  color: #80613f;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+.spyc-hero-copy h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(3.2rem, 6.2vw, 6.2rem);
+  line-height: 0.98;
+  letter-spacing: -3px;
+  font-weight: 800;
+  margin: 0 0 25px;
+  color: #493321;
+}
+
+.spyc-hero-copy h1 span {
+  display: block;
+  color: #7b8a58;
+}
+
+.spyc-hero-lead {
+  max-width: 480px;
+  color: #6c6257;
+  font-size: 1.05rem;
+  line-height: 1.8;
+  margin-bottom: 32px;
+}
+
+.spyc-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 15px;
+}
+
+.spyc-hero-primary,
+.spyc-hero-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 800;
+  transition: 0.25s ease;
+}
+
+.spyc-hero-primary {
+  background: #493321;
+  color: #fff;
+  padding: 16px 23px;
+  border-radius: 4px;
+}
+
+.spyc-hero-primary:hover {
+  background: #6d5239;
+  transform: translateY(-3px);
+}
+
+.spyc-hero-primary span {
+  font-size: 1.1rem;
+}
+
+.spyc-hero-secondary {
+  color: #493321;
+  padding: 14px 5px;
+  border-bottom: 1px solid #a99579;
+}
+
+.spyc-hero-secondary:hover {
+  color: #7b8a58;
+}
+
+.spyc-hero-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  border-top: 1px solid #d9cebd;
+  padding-top: 22px;
+  margin-top: 65px;
+  color: #897b6a;
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+/* PHOTO COLLAGE */
+
+.spyc-hero-visual {
+  position: relative;
+  min-height: 510px;
+}
+
+.spyc-photo-main {
+  position: absolute;
+  top: 25px;
+  right: 35px;
+  width: 75%;
+  height: 390px;
+  overflow: hidden;
+  border-radius: 5px;
+  box-shadow: 0 25px 55px rgba(52, 39, 29, 0.16);
+  transform: rotate(2deg);
+}
+
+.spyc-photo-main img,
+.spyc-photo-award img,
+.spyc-photo-community img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.spyc-photo-award {
+  position: absolute;
+  left: 0;
+  bottom: 35px;
+  width: 43%;
+  height: 225px;
+  overflow: hidden;
+  border: 8px solid #f3eee4;
+  border-radius: 4px;
+  box-shadow: 0 15px 35px rgba(52, 39, 29, 0.2);
+  transform: rotate(-5deg);
+  z-index: 2;
+}
+
+.spyc-photo-community {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 39%;
+  height: 165px;
+  overflow: hidden;
+  border: 6px solid #f3eee4;
+  border-radius: 4px;
+  box-shadow: 0 12px 30px rgba(52, 39, 29, 0.15);
+  transform: rotate(4deg);
+  z-index: 3;
+}
+
+.spyc-visual-tag {
+  position: absolute;
+  right: 5px;
+  top: 0;
+  z-index: 4;
+  background: #7b8a58;
+  color: #fff;
+  padding: 12px 17px;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  transform: rotate(3deg);
+}
+
+.spyc-visual-tag span {
+  color: #e5c99c;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+  .spyc-hero {
+    padding: 65px 6% 40px;
+  }
+
+  .spyc-hero-inner {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .spyc-hero-visual {
+    min-height: 480px;
+    max-width: 650px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .spyc-hero-bottom {
+    margin-top: 40px;
+  }
+}
+
+@media (max-width: 520px) {
+  .spyc-hero {
+    padding: 55px 5% 35px;
+  }
+
+  .spyc-hero-copy h1 {
+    font-size: clamp(2.8rem, 13vw, 4.2rem);
+    letter-spacing: -2px;
+  }
+
+  .spyc-hero-lead {
+    font-size: 0.95rem;
+  }
+
+  .spyc-hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .spyc-hero-visual {
+    min-height: 370px;
+  }
+
+  .spyc-photo-main {
+    right: 12px;
+    width: 82%;
+    height: 285px;
+  }
+
+  .spyc-photo-award {
+    width: 47%;
+    height: 155px;
+    bottom: 25px;
+  }
+
+  .spyc-photo-community {
+    width: 39%;
+    height: 115px;
+  }
+
+  .spyc-visual-tag {
+    font-size: 0.55rem;
+    padding: 9px 11px;
+  }
+
+  .spyc-hero-bottom {
+    font-size: 0.57rem;
+    gap: 12px;
+  }
+}
