@@ -112,3 +112,34 @@ body{background:var(--paper);color:var(--ink)}
   .primary-nav a{border-bottom-color:#d9c9b5}
 }
 @media(max-width:480px){.brand-logo{width:36px;height:36px}}
+
+
+/* Organization directory */
+.org-chart{margin-top:34px}
+.org-level{display:flex;justify-content:center}
+.adviser-card{max-width:360px;width:100%}
+.org-connector{height:34px;width:1px;background:#bda78d;margin:0 auto;position:relative}
+.org-connector:after{content:"";position:absolute;bottom:0;left:-5px;width:10px;height:10px;border-right:1px solid #bda78d;border-bottom:1px solid #bda78d;transform:rotate(45deg)}
+.executive-level{display:block;max-width:920px;margin:0 auto 36px;padding:24px;background:#e9ddcd;border:1px solid #d5c2aa}
+.body-heading{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.body-heading>span{font:1.4rem Georgia,serif;color:#a17b54;border-right:1px solid #cbb69c;padding-right:14px}
+.body-heading h3{font:1.45rem Georgia,serif;color:#493627;margin:0}
+.body-heading p{font-size:.78rem;color:#70665c;margin:3px 0 0}
+.officer-grid{display:grid;gap:14px}
+.executive-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.org-branches{display:grid;grid-template-columns:1fr 1.35fr;gap:18px;align-items:start}
+.org-body-panel{padding:22px;background:#fbf7f0;border:1px solid #d9c9b5}
+.admin-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.legislative-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.officer-card{display:flex;align-items:center;gap:12px;min-width:0;padding:12px;background:#fff;border:1px solid #e2d5c5}
+.photo-placeholder{width:76px;height:86px;flex:0 0 76px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:repeating-linear-gradient(135deg,#eee4d7 0 8px,#f7f1e8 8px 16px);border:1px dashed #bda78d;color:#8b7157}
+.photo-placeholder span{font-size:.68rem;font-weight:800;letter-spacing:.12em}
+.photo-placeholder small{font-size:.53rem;letter-spacing:.08em}
+.officer-info{min-width:0}
+.officer-role{display:block;color:#92704f;font-size:.59rem;font-weight:800;letter-spacing:.09em;line-height:1.4}
+.officer-info h3{font:1.02rem Georgia,serif;color:#493627;line-height:1.2;margin:5px 0 0;overflow-wrap:anywhere}
+.officer-info p{font-size:.72rem;color:#70665c;margin:5px 0 0}
+.organization-section .small-note{margin-top:18px}
+@media(max-width:900px){.org-branches{grid-template-columns:1fr}.admin-grid,.legislative-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){.executive-grid,.admin-grid,.legislative-grid{grid-template-columns:1fr 1fr}.executive-level{padding:18px}.org-body-panel{padding:16px}.officer-card{align-items:flex-start;flex-direction:column}.photo-placeholder{width:100%;height:110px;flex-basis:auto}}
+@media(max-width:420px){.executive-grid,.admin-grid,.legislative-grid{grid-template-columns:1fr}.officer-card{flex-direction:row;align-items:center}.photo-placeholder{width:72px;height:82px;flex:0 0 72px}}
