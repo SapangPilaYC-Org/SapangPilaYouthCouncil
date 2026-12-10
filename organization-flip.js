@@ -210,3 +210,59 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 });
+/* SPYC Organization Body Filter */
+const filterButtons = document.querySelectorAll(".org-filter-btn");
+
+const filterTargets = [
+  {
+    button: "all",
+    selector: "#organization .officer-card"
+  },
+  {
+    button: "executive",
+    selector: "#organization .executive-level"
+  },
+  {
+    button: "administrative",
+    selector: "#organization .org-body-panel:nth-of-type(1)"
+  },
+  {
+    button: "legislative",
+    selector: "#organization .org-body-panel:nth-of-type(2)"
+  }
+];
+
+filterButtons.forEach(button => {
+  button.addEventListener("click", () => {
+    const selected = button.dataset.orgFilter;
+
+    filterButtons.forEach(item => {
+      const active = item === button;
+      item.classList.toggle("active", active);
+      item.setAttribute("aria-pressed", String(active));
+    });
+
+    const organization = document.querySelector("#organization");
+    const adviser = organization.querySelector(".adviser-level");
+    const connector = organization.querySelector(".org-connector");
+    const executive = organization.querySelector(".executive-level");
+    const branches = organization.querySelector(".org-branches");
+    const admin = branches?.querySelectorAll(".org-body-panel")[0];
+    const legislative = branches?.querySelectorAll(".org-body-panel")[1];
+
+    const sections = {
+      all: [adviser, connector, executive, branches],
+      executive: [executive],
+      administrative: [admin],
+      legislative: [legislative]
+    };
+
+    [adviser, connector, executive, branches].forEach(element => {
+      if (element) element.hidden = true;
+    });
+
+    (sections[selected] || sections.all).forEach(element => {
+      if (element) element.hidden = false;
+    });
+  });
+});
