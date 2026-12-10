@@ -50,3 +50,51 @@
     font-size: .72rem;
   }
 }
+/* SPYC Organization Filter Visibility */
+
+.organization-section [hidden] {
+  display: none !important;
+}
+
+.org-filter {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 25px 0 30px;
+}
+
+.org-filter-btn {
+  padding: 11px 18px;
+  border: 1px solid #cbb69c;
+  border-radius: 30px;
+  background: #fbf7f0;
+  color: #493627;
+  font-size: .82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .25s ease;
+}
+
+.org-filter-btn:hover,
+.org-filter-btn.active {
+  background: #76583f;
+  color: #fff;
+  border-color: #76583f;
+}
+
+.org-filter-btn:focus-visible {
+  outline: 3px solid #92704f;
+  outline-offset: 3px;
+}
+
+@media (max-width: 650px) {
+  .org-filter {
+    gap: 8px;
+  }
+
+  .org-filter-btn {
+    padding: 9px 13px;
+    font-size: .74rem;
+  }
+}
