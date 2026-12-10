@@ -1,108 +1,52 @@
+/* SPYC Flip Card - Details Refinement */
 
-/* SPYC Organization Flip Cards — earth-tone theme */
-.organization-section .officer-card {
-  display: block;
-  position: relative;
-  min-width: 0;
-  min-height: 142px;
-  padding: 0;
-  border: 1px solid #d9c9b5;
-  background: transparent;
-  perspective: 1000px;
-  cursor: pointer;
-  outline-offset: 4px;
-}
-.organization-section .officer-card:focus-visible {
-  outline: 3px solid #92704f;
-}
-.organization-section .officer-card .flip-inner {
-  position: relative;
-  min-height: 142px;
-  height: 100%;
-  transform-style: preserve-3d;
-  transition: transform .65s cubic-bezier(.2,.7,.2,1);
-}
-.organization-section .officer-card.is-flipped .flip-inner {
-  transform: rotateY(180deg);
-}
-.organization-section .flip-front,
 .organization-section .flip-back {
-  min-height: 142px;
-  height: 100%;
-  width: 100%;
-  padding: 14px;
-  display: flex;
-  align-items: center;
-  gap: 13px;
-  background: #fbf7f0;
-  -webkit-backface-visibility: hidden;
-  backface-visibility: hidden;
+  overflow-y: auto;
+  padding: 16px;
 }
-.organization-section .flip-front {
-  position: relative;
-  z-index: 1;
+
+.organization-section .flip-back .details-position {
+  color: #92704f;
+  font-size: .68rem;
+  font-weight: 800;
+  letter-spacing: .08em;
+  text-transform: uppercase;
 }
-.organization-section .flip-front .photo-placeholder {
-  width: 82px;
-  height: 96px;
-  flex: 0 0 82px;
-}
-.organization-section .flip-back {
-  position: absolute;
-  inset: 0;
-  transform: rotateY(180deg);
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: center;
-  gap: 7px;
-  color: #493627;
-  background:
-    radial-gradient(circle at 100% 0%, #d9bd9850 0 2px, transparent 3px 100%),
-    repeating-linear-gradient(135deg, #eadcc8 0 12px, #f1e9dd 12px 24px);
-  border: 1px solid #cbb69c;
-  text-align: left;
-}
-.organization-section .flip-back strong {
-  font: 1.05rem Georgia, serif;
-  color: #493627;
-  line-height: 1.2;
-}
-.organization-section .flip-back p {
-  margin: 0;
-  font-size: .78rem;
-  line-height: 1.5;
-  color: #70665c;
-}
-.organization-section .flip-back small {
-  margin-top: 5px;
+
+.organization-section .flip-back .details-label {
+  margin: 5px 0 0;
   color: #92704f;
   font-size: .62rem;
   font-weight: 800;
-  letter-spacing: .12em;
-  text-transform: uppercase;
+  letter-spacing: .08em;
 }
-.organization-section .officer-info h3 {
-  font-size: 1rem;
+
+.organization-section .flip-back .details-description {
+  font-size: .76rem;
+  line-height: 1.5;
+  color: #493627;
 }
-.organization-section .adviser-card {
-  max-width: 360px;
+
+.organization-section .flip-back .details-committee {
+  margin: 2px 0;
+  font-size: .72rem;
+  font-weight: 700;
+  color: #6b543e;
+  line-height: 1.4;
 }
-.organization-section .officer-card:hover {
-  border-color: #92704f;
+
+.organization-section .flip-back .flip-hint {
+  margin-top: 5px;
+  font-size: .58rem;
+  color: #92704f;
 }
+
 @media (max-width: 650px) {
-  .organization-section .officer-card,
-  .organization-section .officer-card .flip-inner,
-  .organization-section .flip-front,
   .organization-section .flip-back {
-    min-height: 158px;
+    padding: 12px;
   }
-  .organization-section .flip-front .photo-placeholder {
-    height: 112px;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .organization-section .officer-card .flip-inner {
-    transition: none;
+
+  .organization-section .flip-back .details-description {
+    font-size: .72rem;
   }
 }
