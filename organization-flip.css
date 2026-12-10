@@ -90,11 +90,6 @@
 .organization-section .officer-card:hover {
   border-color: #92704f;
 }
-@media (hover: hover) and (pointer: fine) {
-  .organization-section .officer-card:hover .flip-inner {
-    transform: rotateY(180deg);
-  }
-}
 @media (max-width: 650px) {
   .organization-section .officer-card,
   .organization-section .officer-card .flip-inner,
