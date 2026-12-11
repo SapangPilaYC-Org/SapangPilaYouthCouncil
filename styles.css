@@ -491,7 +491,7 @@ body{background:var(--paper);color:var(--ink)}
 }
 
 .glance-number {
-  color: #496044;
+  color: #76583f;
   font-family: Georgia, serif;
   font-size: clamp(4.5rem, 8vw, 6.5rem);
   line-height: 1;
@@ -514,8 +514,8 @@ body{background:var(--paper);color:var(--ink)}
 }
 
 .glance-featured {
-  background: #344b35;
-  border-color: #344b35;
+  background: #493321;
+  border-color: #493321;
 }
 
 .glance-featured .glance-number {
@@ -527,7 +527,7 @@ body{background:var(--paper);color:var(--ink)}
 }
 
 .glance-featured > p {
-  color: #f0e9dc;
+  color: #f3eee5;
 }
 
 .glance-message {
@@ -536,7 +536,7 @@ body{background:var(--paper);color:var(--ink)}
 }
 
 .glance-message h3 {
-  color: #344b35;
+  color: #493321;
   font-family: Georgia, serif;
   font-size: clamp(1.6rem, 2.5vw, 2.2rem);
   line-height: 1.25;
