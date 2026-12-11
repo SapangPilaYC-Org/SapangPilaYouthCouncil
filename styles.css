@@ -218,7 +218,7 @@ body{background:var(--paper);color:var(--ink)}
 
 .spyc-hero-copy h1 span {
   display: block;
-  color: #7b8a58;
+  color: #92704f;
 }
 
 .spyc-hero-lead {
@@ -271,7 +271,7 @@ body{background:var(--paper);color:var(--ink)}
 }
 
 .spyc-hero-secondary:hover {
-  color: #7b8a58;
+  color: #92704f;
 }
 
 .spyc-hero-bottom {
@@ -348,7 +348,7 @@ body{background:var(--paper);color:var(--ink)}
   right: 5px;
   top: 0;
   z-index: 4;
-  background: #7b8a58;
+background: #493321;
   color: #fff;
   padding: 12px 17px;
   font-size: 0.68rem;
