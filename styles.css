@@ -933,3 +933,79 @@ background: #493321;
     transform: none;
   }
 }
+
+
+.quick-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 5px;
+  transition: transform .3s ease, box-shadow .3s ease,
+              border-color .3s ease;
+}
+
+.quick-card::after {
+  content: "";
+  position: absolute;
+  width: 90px;
+  height: 90px;
+  right: -45px;
+  bottom: -45px;
+  border: 1px solid #b18a5e55;
+  border-radius: 50%;
+  transition: transform .4s ease;
+  pointer-events: none;
+}
+
+.quick-card:hover {
+  transform: translateY(-7px);
+  border-color: #b18a5e;
+  box-shadow: 0 15px 30px rgba(33, 27, 23, .09);
+}
+
+.quick-card:hover::after {
+  transform: scale(2.2);
+}
+
+.card-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 4px;
+  transition: background .3s ease, transform .3s ease;
+}
+
+.quick-card:hover .card-icon {
+  background: #493321;
+  color: #fbf7f0;
+  transform: rotate(-5deg);
+}
+
+.quick-card h3 {
+  transition: color .3s ease;
+}
+
+.quick-card:hover h3 {
+  color: #92704f;
+}
+
+.arrow {
+  display: inline-block;
+  transition: transform .3s ease;
+}
+
+.quick-card:hover .arrow {
+  transform: translateX(6px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .quick-card,
+  .quick-card::after,
+  .card-icon,
+  .quick-card h3,
+  .arrow {
+    transition: none;
+  }
+
+  .quick-card:hover {
+    transform: none;
+  }
+}
