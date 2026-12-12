@@ -1531,3 +1531,113 @@ background: #493321;
     transition: none;
   }
 }
+
+.section-space {
+  position: relative;
+}
+
+/* About section */
+#about {
+  border-top: 8px solid transparent;
+  border-image: repeating-linear-gradient(
+    90deg,
+    #493321 0 12px,
+    #b18a5e 12px 20px,
+    #eadcc8 20px 28px
+  ) 8;
+}
+
+/* Organization section */
+#organization {
+  position: relative;
+  overflow: hidden;
+}
+
+#organization::before {
+  content: "";
+  position: absolute;
+  top: 30px;
+  right: -65px;
+  width: 210px;
+  height: 210px;
+  border: 1px solid rgba(177, 138, 94, .22);
+  transform: rotate(45deg);
+  pointer-events: none;
+}
+
+#organization::after {
+  content: "";
+  position: absolute;
+  top: 65px;
+  right: -30px;
+  width: 140px;
+  height: 140px;
+  border: 1px solid rgba(177, 138, 94, .18);
+  transform: rotate(45deg);
+  pointer-events: none;
+}
+
+/* Programs — woven geometric texture */
+.programs-section {
+  background-image:
+    repeating-linear-gradient(
+      45deg,
+      rgba(234, 220, 200, .035) 0,
+      rgba(234, 220, 200, .035) 1px,
+      transparent 1px,
+      transparent 16px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(234, 220, 200, .035) 0,
+      rgba(234, 220, 200, .035) 1px,
+      transparent 1px,
+      transparent 16px
+    ),
+    linear-gradient(135deg, #493321, #382719);
+}
+
+/* News section geometric accent */
+.news-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.news-section::after {
+  content: "";
+  position: absolute;
+  right: -80px;
+  bottom: -100px;
+  width: 260px;
+  height: 260px;
+  border: 1px solid rgba(177, 138, 94, .22);
+  transform: rotate(45deg);
+  pointer-events: none;
+}
+
+/* Transparency heritage border */
+.transparency-section {
+  border-top: 8px solid transparent;
+  border-image: repeating-linear-gradient(
+    90deg,
+    #493321 0 12px,
+    #b18a5e 12px 20px,
+    #eadcc8 20px 28px
+  ) 8;
+}
+
+/* Keep decorative elements from blocking content */
+#organization > *,
+.news-section > *,
+.transparency-section > * {
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 600px) {
+  #organization::before,
+  #organization::after,
+  .news-section::after {
+    opacity: .45;
+  }
+}
