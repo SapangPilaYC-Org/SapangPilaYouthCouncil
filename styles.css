@@ -5604,3 +5604,23 @@ background: #493321;
     width: 16% !important;
   }
 }
+
+/* Mobile navigation dropdown */
+
+@media (max-width: 768px) {
+  .site-header .primary-nav {
+    background: #35251d !important;
+    border-top: 1px solid rgba(198,154,88,.3);
+    box-shadow: 0 12px 20px rgba(0,0,0,.22);
+  }
+
+  .site-header .primary-nav a {
+    color: #f5eddf !important;
+    border-bottom: 1px solid rgba(198,154,88,.15);
+  }
+
+  .site-header .primary-nav a:hover {
+    background: rgba(198,154,88,.12);
+    color: #d8ad67 !important;
+  }
+}
