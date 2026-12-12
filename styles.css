@@ -6107,3 +6107,70 @@ background: #493321;
     letter-spacing: .7px;
   }
 }
+
+/* =========================================
+   SPYC HEADER — DARK BROWN NAVIGATION FIX
+========================================= */
+
+header.site-header,
+.site-header {
+  background: #35251d !important;
+  border-bottom: 2px solid #c69a58 !important;
+}
+
+.site-header .topline {
+  background: #281c16 !important;
+}
+
+.site-header .header-main,
+.site-header .container.header-main {
+  background: #35251d !important;
+  color: #f5eddf !important;
+  min-height: 90px;
+}
+
+.site-header .brand,
+.site-header .brand-copy strong {
+  color: #f5eddf !important;
+}
+
+.site-header .brand-copy span {
+  color: #d5b98e !important;
+}
+
+.site-header .primary-nav {
+  background: transparent !important;
+}
+
+.site-header .primary-nav a {
+  color: #f5eddf !important;
+}
+
+.site-header .primary-nav a:hover,
+.site-header .primary-nav a:focus {
+  color: #d5a45d !important;
+}
+
+.site-header .primary-nav a::after {
+  background: #c69a58 !important;
+}
+
+.site-header .menu-toggle {
+  background: transparent !important;
+  border: 1px solid rgba(198, 154, 88, .6) !important;
+}
+
+.site-header .menu-toggle span {
+  background: #f5eddf !important;
+}
+
+@media (max-width: 768px) {
+  .site-header .primary-nav {
+    background: #35251d !important;
+    border-top: 1px solid rgba(198, 154, 88, .3);
+  }
+
+  .site-header .primary-nav a {
+    color: #f5eddf !important;
+  }
+}
