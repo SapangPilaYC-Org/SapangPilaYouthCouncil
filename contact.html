@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Get in touch with the Sapang Pila Youth Council.">
+  <meta name="theme-color" content="#35251d">
+  <title>Contact | Sapang Pila Youth Council</title>
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+
+  <style>
+    .contact-page {
+      background: #f7f1e8;
+      min-height: 70vh;
+      padding: 85px 0 100px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .contact-page::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      opacity: .12;
+      pointer-events: none;
+      background-image:
+        repeating-linear-gradient(45deg, transparent 0 22px, #9b7650 23px 24px),
+        repeating-linear-gradient(-45deg, transparent 0 22px, #9b7650 23px 24px);
+      mask-image: linear-gradient(90deg, #000, transparent 45%);
+    }
+
+    .contact-heading {
+      position: relative;
+      max-width: 760px;
+      margin-bottom: 48px;
+    }
+
+    .contact-heading .eyebrow {
+      color: #987044;
+    }
+
+    .contact-heading h1 {
+      font: clamp(2.5rem, 6vw, 4.5rem)/1.08 Georgia, serif;
+      color: #35251d;
+      margin: 0 0 18px;
+    }
+
+    .contact-heading p:not(.eyebrow) {
+      color: #76685a;
+      max-width: 620px;
+    }
+
+    .contact-layout {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 22px;
+    }
+
+    .contact-card {
+      background: #fffdf9;
+      border: 1px solid #e4d7c5;
+      padding: clamp(25px, 4vw, 42px);
+      box-shadow: 0 12px 35px #35251d0b;
+    }
+
+    .contact-card h2 {
+      font: 1.7rem Georgia, serif;
+      color: #35251d;
+      margin: 0 0 16px;
+    }
+
+    .contact-card p {
+      color: #76685a;
+      font-size: .92rem;
+    }
+
+    .contact-location {
+      background: #35251d;
+      color: #f5eddf;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .contact-location::after {
+      content: "SPYC";
+      position: absolute;
+      right: -12px;
+      bottom: -32px;
+      font: 700 6rem Georgia, serif;
+      color: #ffffff0b;
+      letter-spacing: -.08em;
+    }
+
+    .contact-location .eyebrow {
+      color: #d4ad75;
+    }
+
+    .contact-location h2 {
+      color: #fff5e8;
+    }
+
+    .contact-location p {
+      color: #dfcfba;
+    }
+
+    .location-label {
+      display: block;
+      color: #d4ad75;
+      font-size: .68rem;
+      font-weight: 800;
+      letter-spacing: .15em;
+      margin-top: 28px;
+    }
+
+    .location-address {
+      font: 1.25rem/1.6 Georgia, serif;
+      color: #fff5e8 !important;
+      margin-top: 8px;
+    }
+
+    .contact-note {
+      position: relative;
+      margin-top: 22px;
+      padding: 22px 25px;
+      border-left: 4px solid #b88b53;
+      background: #eee3d3;
+    }
+
+    .contact-note strong {
+      color: #493528;
+    }
+
+    .contact-note p {
+      margin: 6px 0 0;
+      color: #76685a;
+      font-size: .86rem;
+    }
+
+    @media(max-width: 760px) {
+      .contact-page {
+        padding: 60px 0 75px;
+      }
+
+      .contact-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="topline">
+      <div class="container topline-inner">
+        <span>Republic of the Philippines</span>
+        <span>Barangay San Juan · Taytay, Rizal</span>
+      </div>
+    </div>
+
+    <div class="container header-main">
+      <a class="brand" href="index.html" aria-label="Sapang Pila Youth Council home">
+        <img class="brand-logo" src="spyc-logo.png" alt="SPYC official emblem">
+        <div class="brand-copy">
+          <strong>SAPANG PILA YOUTH COUNCIL</strong>
+          <span>Official Organization Website</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" aria-expanded="false"
+        aria-controls="primary-nav" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="organization.html">Organization</a>
+        <a href="programs.html">Programs</a>
+        <a href="news.html">News</a>
+        <a href="transparency.html">Transparency</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="contact-page">
+      <div class="container">
+
+        <div class="contact-heading">
+          <p class="eyebrow">Connect with SPYC</p>
+          <h1>Let's Build a More Active Community.</h1>
+          <p>
+            Have a question, an idea, or an opportunity to collaborate?
+            The Sapang Pila Youth Council welcomes meaningful conversations
+            and initiatives that support the youth and the community.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+
+          <article class="contact-card">
+            <p class="eyebrow">Get in touch</p>
+            <h2>We're Here to Connect.</h2>
+            <p>
+              SPYC welcomes inquiries and concerns related to youth
+              participation, community programs, volunteer opportunities,
+              partnerships, and other youth-centered initiatives.
+            </p>
+
+            <div class="contact-note">
+              <strong>Official communication channels</strong>
+              <p>
+                Verified contact details and official social media links
+                will be published here once confirmed.
+              </p>
+            </div>
+
+            <div class="contact-note">
+              <strong>Working together</strong>
+              <p>
+                We value partnerships with individuals, organizations,
+                institutions, and community stakeholders who share our
+                commitment to youth development.
+              </p>
+            </div>
+          </article>
+
+          <article class="contact-card contact-location">
+            <p class="eyebrow">Our community</p>
+            <h2>Find SPYC.</h2>
+            <p>
+              Rooted in the community, working alongside the young people
+              of Sapang Pila.
+            </p>
+
+            <span class="location-label">OFFICIAL LOCATION</span>
+            <p class="location-address">
+              Sitio Sapang Pila,<br>
+              Barangay San Juan,<br>
+              Taytay, Rizal,<br>
+              Philippines
+            </p>
+
+            <span class="location-label">OUR COMMITMENT</span>
+            <p>
+              AKTIBO. INKLUSIBO. PROGRESIBO.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-pattern"></div>
+
+    <div class="container footer-grid">
+
+      <div class="footer-identity">
+        <a class="brand footer-brand" href="index.html">
+          <img class="brand-logo" src="spyc-logo.png" alt="SPYC official emblem">
+          <div class="brand-copy">
+            <strong>SAPANG PILA<br>YOUTH COUNCIL</strong>
+            <span>Official Organization Website</span>
+          </div>
+        </a>
+
+        <p class="footer-description">
+          AKTIBO. INKLUSIBO. PROGRESIBO.
+        </p>
+
+        <span class="footer-established">ESTABLISHED 1992 · TAYTAY, RIZAL</span>
+      </div>
+
+      <div class="footer-navigation">
+        <h3>Explore</h3>
+        <a href="about.html">About SPYC</a>
+        <a href="organization.html">Our Organization</a>
+        <a href="programs.html">Programs & Projects</a>
+        <a href="news.html">News & Updates</a>
+        <a href="transparency.html">Transparency</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div class="footer-contact">
+        <h3>Find Us</h3>
+        <p class="footer-location-label">OFFICIAL LOCATION</p>
+        <p>
+          Sitio Sapang Pila,<br>
+          Barangay San Juan,<br>
+          Taytay, Rizal, Philippines
+        </p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <span>© <span id="year"></span> Sapang Pila Youth Council. All rights reserved.</span>
+        <span>AKTIBO. INKLUSIBO. PROGRESIBO.</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
