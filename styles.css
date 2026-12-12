@@ -5570,3 +5570,19 @@ background: #493321;
   .center-09 { top: 17%; left: 24%; }
   .center-10 { top: 91%; left: 50%; }
 }
+
+/* Remove white tiles behind the center logos */
+
+.orbit-center {
+  background: transparent !important;
+  padding: 0 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  object-fit: contain;
+  filter: drop-shadow(0 3px 5px rgba(0,0,0,.3));
+}
+
+.orbit-center:hover {
+  box-shadow: none !important;
+}
