@@ -5382,3 +5382,114 @@ background: #493321;
     font-size: .5rem;
   }
 }
+
+/* =========================================
+   FINAL HOME HERO REFINEMENTS
+========================================= */
+
+/* Circular arrangement of all 10 center logos */
+
+.centers-orbit {
+  overflow: visible;
+}
+
+.orbit-center {
+  width: 13.5%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Ten evenly spaced positions around the circle */
+
+.center-01 { top: 5%;  left: 50%; }
+.center-02 { top: 14%; left: 77%; }
+.center-03 { top: 36%; left: 94%; }
+.center-04 { top: 64%; left: 94%; }
+.center-05 { top: 86%; left: 77%; }
+.center-06 { top: 86%; left: 23%; }
+.center-07 { top: 64%; left: 6%; }
+.center-08 { top: 36%; left: 6%; }
+.center-09 { top: 14%; left: 23%; }
+.center-10 { top: 95%; left: 50%; }
+
+/* Slightly larger SPYC logo */
+
+.orbit-center-logo {
+  width: 39%;
+  padding: 10px;
+}
+
+/* Full-width SDG strip */
+
+.spyc-sdg-strip {
+  width: 100%;
+  margin-left: -5.6%;
+  margin-right: -5.6%;
+  padding-left: 5.6%;
+  padding-right: 5.6%;
+  box-sizing: content-box;
+}
+
+.sdg-strip-track {
+  width: 100%;
+  justify-content: space-between;
+  gap: 5px;
+  overflow-x: visible;
+}
+
+.sdg-strip-track img {
+  flex: 1 1 0;
+  width: 0;
+  min-width: 0;
+  max-width: 75px;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+
+/* Mobile refinements */
+
+@media (max-width: 600px) {
+
+  .orbit-center {
+    width: 14%;
+  }
+
+  .orbit-center-logo {
+    width: 39%;
+    padding: 6px;
+  }
+
+  .center-01 { top: 5%;  left: 50%; }
+  .center-02 { top: 14%; left: 77%; }
+  .center-03 { top: 36%; left: 94%; }
+  .center-04 { top: 64%; left: 94%; }
+  .center-05 { top: 86%; left: 77%; }
+  .center-06 { top: 86%; left: 23%; }
+  .center-07 { top: 64%; left: 6%; }
+  .center-08 { top: 36%; left: 6%; }
+  .center-09 { top: 14%; left: 23%; }
+  .center-10 { top: 95%; left: 50%; }
+
+  .spyc-sdg-strip {
+    width: 100%;
+    margin-left: -14px;
+    margin-right: -14px;
+    padding-left: 14px;
+    padding-right: 14px;
+    box-sizing: content-box;
+  }
+
+  .sdg-strip-track {
+    justify-content: flex-start;
+    overflow-x: auto;
+    gap: 6px;
+  }
+
+  .sdg-strip-track img {
+    flex: 0 0 43px;
+    width: 43px;
+    height: 43px;
+  }
+}
