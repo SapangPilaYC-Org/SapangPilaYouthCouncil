@@ -5586,3 +5586,21 @@ background: #493321;
 .orbit-center:hover {
   box-shadow: none !important;
 }
+
+/* Make the 10 Center logos more visible */
+
+.orbit-center {
+  width: 16% !important;
+  padding: 0 !important;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 7px rgba(0,0,0,.35));
+  transition: transform .25s ease, filter .25s ease;
+}
+
+/* Keep the center logos proportional on mobile */
+
+@media (max-width: 600px) {
+  .orbit-center {
+    width: 16% !important;
+  }
+}
