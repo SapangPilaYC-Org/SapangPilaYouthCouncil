@@ -5624,3 +5624,486 @@ background: #493321;
     color: #d8ad67 !important;
   }
 }
+
+/* =========================================
+   SPYC HOME — EXPLORE SECTION REDESIGN
+========================================= */
+
+.explore-redesign {
+  position: relative;
+  overflow: hidden;
+  padding: 100px 0;
+  background: #f5eddf;
+  color: #35251d;
+}
+
+.explore-redesign::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: .12;
+  background:
+    repeating-linear-gradient(
+      45deg,
+      transparent 0 22px,
+      #a65f3e 22px 24px,
+      transparent 24px 46px
+    );
+  mask-image: linear-gradient(to right, black, transparent 75%);
+}
+
+.explore-layout {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: .85fr 1.15fr;
+  gap: 90px;
+  align-items: center;
+}
+
+.explore-intro {
+  position: relative;
+  padding: 20px 0;
+}
+
+.explore-kicker,
+.journey-topline,
+.journey-history-top,
+.journey-card-label,
+.journey-footer {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.explore-kicker {
+  display: inline-block;
+  color: #a65f3e;
+  margin-bottom: 25px;
+}
+
+.explore-intro h2 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: clamp(48px, 5vw, 76px);
+  line-height: .98;
+  letter-spacing: -3px;
+  color: #35251d;
+}
+
+.explore-intro h2 em,
+.journey-heading h2 em {
+  color: #a65f3e;
+  font-weight: 400;
+}
+
+.explore-intro p {
+  max-width: 370px;
+  margin-top: 25px;
+  color: #705b4a;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.explore-decoration {
+  display: block;
+  margin-top: 35px;
+  color: #c69a58;
+  font-size: 55px;
+  line-height: 1;
+}
+
+.explore-directory {
+  border-top: 1px solid rgba(53, 37, 29, .25);
+}
+
+.explore-link {
+  display: grid;
+  grid-template-columns: 55px 1fr 35px;
+  gap: 20px;
+  align-items: center;
+  min-height: 105px;
+  padding: 18px 10px;
+  border-bottom: 1px solid rgba(53, 37, 29, .25);
+  color: #35251d;
+  text-decoration: none;
+  transition: background .3s ease, padding .3s ease;
+}
+
+.explore-link:hover {
+  padding-left: 22px;
+  background: rgba(198, 154, 88, .13);
+}
+
+.explore-index {
+  color: #a65f3e;
+  font-family: Georgia, serif;
+  font-size: 23px;
+}
+
+.explore-link-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.explore-link-copy strong {
+  font-family: Georgia, serif;
+  font-size: 21px;
+  font-weight: 600;
+}
+
+.explore-link-copy small {
+  color: #806d5c;
+  font-size: 12px;
+  letter-spacing: .3px;
+}
+
+.explore-arrow {
+  color: #a65f3e;
+  font-size: 25px;
+  transition: transform .3s ease;
+}
+
+.explore-link:hover .explore-arrow {
+  transform: translate(4px, -4px);
+}
+
+
+/* =========================================
+   SPYC HOME — JOURNEY & IMPACT REDESIGN
+========================================= */
+
+.journey-redesign {
+  position: relative;
+  overflow: hidden;
+  padding: 95px 0 55px;
+  background: #35251d;
+  color: #f5eddf;
+}
+
+.journey-redesign::after {
+  content: "";
+  position: absolute;
+  right: -100px;
+  top: -120px;
+  width: 400px;
+  height: 400px;
+  border: 1px solid rgba(198, 154, 88, .18);
+  transform: rotate(45deg);
+  pointer-events: none;
+}
+
+.journey-topline {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(245, 237, 223, .22);
+  color: #c69a58;
+}
+
+.journey-heading {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 40px;
+  padding: 45px 0 55px;
+}
+
+.journey-heading h2 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: clamp(45px, 5.5vw, 76px);
+  line-height: .98;
+  letter-spacing: -2px;
+  color: #f5eddf;
+}
+
+.journey-heading h2 em {
+  color: #d5a45d;
+}
+
+.journey-heading p {
+  max-width: 340px;
+  margin: 0 0 5px;
+  color: #d3c2ae;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.journey-layout {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.25fr .9fr .9fr;
+  gap: 15px;
+}
+
+.journey-history,
+.journey-programs,
+.journey-identity {
+  position: relative;
+  min-height: 330px;
+  padding: 30px;
+  overflow: hidden;
+}
+
+.journey-history {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #68432f;
+  border: 1px solid rgba(245, 237, 223, .15);
+}
+
+.journey-history-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #e5c99c;
+}
+
+.journey-star {
+  font-size: 28px;
+  color: #d5a45d;
+}
+
+.journey-year {
+  display: block;
+  margin: 15px 0;
+  font-family: Georgia, serif;
+  font-size: clamp(75px, 9vw, 125px);
+  line-height: .9;
+  letter-spacing: -7px;
+  color: #f5eddf;
+}
+
+.journey-history-bottom {
+  display: flex;
+  align-items: end;
+  gap: 25px;
+  border-top: 1px solid rgba(245, 237, 223, .25);
+  padding-top: 20px;
+}
+
+.journey-history-bottom div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.journey-history-bottom strong {
+  font-family: Georgia, serif;
+  font-size: 37px;
+  color: #d5a45d;
+}
+
+.journey-history-bottom span {
+  font-size: 9px;
+  letter-spacing: 1.3px;
+  color: #e5c99c;
+}
+
+.journey-history-bottom p {
+  margin: 0;
+  color: #e4d5c5;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.journey-programs {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #c69a58;
+  color: #35251d;
+}
+
+.journey-card-label {
+  display: block;
+  color: #68432f;
+}
+
+.journey-program-number {
+  display: block;
+  margin: 25px 0 5px;
+  font-family: Georgia, serif;
+  font-size: 83px;
+  line-height: .9;
+  color: #35251d;
+}
+
+.journey-programs h3 {
+  margin: 12px 0;
+  font-family: Georgia, serif;
+  font-size: 23px;
+}
+
+.journey-programs p {
+  max-width: 250px;
+  margin: 0;
+  color: #503426;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.journey-card-symbol {
+  position: absolute;
+  right: 22px;
+  bottom: 12px;
+  color: rgba(53, 37, 29, .15);
+  font-size: 75px;
+}
+
+.journey-identity {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #f5eddf;
+  color: #35251d;
+}
+
+.journey-identity .journey-card-label {
+  color: #a65f3e;
+}
+
+.journey-identity h3 {
+  margin: 35px 0 25px;
+  font-family: Georgia, serif;
+  font-size: clamp(25px, 2.5vw, 35px);
+  line-height: 1.25;
+  letter-spacing: -1px;
+}
+
+.journey-identity-line {
+  width: 55px;
+  height: 3px;
+  background: #a65f3e;
+}
+
+.journey-identity p {
+  margin: 17px 0 0;
+  color: #806d5c;
+  font-size: 12px;
+}
+
+.journey-footer {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-top: 35px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(245, 237, 223, .2);
+  color: #c69a58;
+  font-size: 9px;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .explore-layout {
+    grid-template-columns: 1fr 1.2fr;
+    gap: 40px;
+  }
+
+  .journey-layout {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .journey-history {
+    grid-column: 1 / -1;
+    min-height: 280px;
+  }
+}
+
+@media (max-width: 650px) {
+  .explore-redesign {
+    padding: 65px 0;
+  }
+
+  .explore-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .explore-intro h2 {
+    font-size: 55px;
+  }
+
+  .explore-decoration {
+    display: none;
+  }
+
+  .explore-link {
+    grid-template-columns: 38px 1fr 25px;
+    gap: 12px;
+    min-height: 90px;
+    padding: 15px 5px;
+  }
+
+  .explore-link-copy strong {
+    font-size: 17px;
+  }
+
+  .explore-link-copy small {
+    font-size: 11px;
+  }
+
+  .journey-redesign {
+    padding: 65px 0 35px;
+  }
+
+  .journey-topline {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .journey-heading {
+    display: block;
+    padding: 35px 0;
+  }
+
+  .journey-heading h2 {
+    font-size: 54px;
+  }
+
+  .journey-heading p {
+    margin-top: 22px;
+  }
+
+  .journey-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .journey-history,
+  .journey-programs,
+  .journey-identity {
+    min-height: 270px;
+  }
+
+  .journey-history {
+    grid-column: auto;
+  }
+
+  .journey-year {
+    font-size: 100px;
+  }
+
+  .journey-footer {
+    font-size: 7px;
+    letter-spacing: .7px;
+  }
+}
