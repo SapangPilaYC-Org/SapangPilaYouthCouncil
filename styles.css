@@ -2060,3 +2060,255 @@ background: #493321;
     letter-spacing: 2px;
   }
 }
+
+/* SPYC CONTACT & FOOTER — FILIPINO HERITAGE DESIGN */
+
+.involve-section {
+  position: relative;
+  overflow: hidden;
+  background:
+    repeating-linear-gradient(
+      45deg,
+      rgba(234,220,200,.045) 0 1px,
+      transparent 1px 13px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(177,138,94,.05) 0 1px,
+      transparent 1px 13px
+    ),
+    linear-gradient(120deg,#493321,#382719);
+}
+
+.involve-inner {
+  position: relative;
+  z-index: 1;
+  gap: 35px;
+}
+
+.involve-inner h2 {
+  max-width: 650px;
+  color: #fbf7f0;
+  font-family: Georgia,serif;
+  font-size: clamp(2rem,4vw,3.2rem);
+  line-height: 1.15;
+}
+
+.involve-inner p:not(.eyebrow) {
+  max-width: 600px;
+  color: #eadcc8;
+  line-height: 1.85;
+}
+
+.involve-inner .button {
+  border: 1px solid #d9bd98;
+  transition: .3s ease;
+}
+
+.involve-inner .button:hover {
+  background: #d9bd98;
+  color: #493321;
+  transform: translateY(-3px);
+}
+
+/* FOOTER */
+
+.site-footer {
+  position: relative;
+  overflow: hidden;
+  background: #211b17;
+  color: #eadcc8;
+}
+
+.footer-pattern {
+  height: 13px;
+  width: 100%;
+  background:
+    repeating-linear-gradient(
+      45deg,
+      #b18a5e 0 4px,
+      #493321 4px 9px,
+      #eadcc8 9px 11px,
+      #493321 11px 16px
+    );
+}
+
+.footer-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.4fr .8fr 1fr;
+  gap: 65px;
+  padding-top: 65px;
+  padding-bottom: 60px;
+}
+
+.footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.footer-brand .brand-logo {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+}
+
+.footer-brand .brand-copy strong {
+  color: #fbf7f0;
+  font-family: Georgia,serif;
+  font-size: .95rem;
+  line-height: 1.35;
+}
+
+.footer-brand .brand-copy span {
+  color: #b18a5e;
+  font-size: .68rem;
+}
+
+.footer-description {
+  margin-top: 25px;
+  color: #d9bd98;
+  font-family: Georgia,serif;
+  font-size: 1rem;
+  letter-spacing: 1.5px;
+  line-height: 1.7;
+}
+
+.footer-established {
+  display: inline-block;
+  margin-top: 12px;
+  color: #a9957e;
+  font-size: .62rem;
+  letter-spacing: 1.5px;
+}
+
+.footer-grid h3 {
+  margin-bottom: 23px;
+  color: #d9bd98;
+  font-family: Georgia,serif;
+  font-size: 1.2rem;
+}
+
+.footer-navigation,
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-navigation a,
+.footer-contact a {
+  margin-bottom: 13px;
+  color: #eadcc8;
+  font-size: .88rem;
+  text-decoration: none;
+  transition: color .25s ease, transform .25s ease;
+}
+
+.footer-navigation a:hover,
+.footer-contact a:hover {
+  color: #d9bd98;
+  transform: translateX(4px);
+}
+
+.footer-contact p {
+  color: #c9bba9;
+  font-size: .88rem;
+  line-height: 1.8;
+}
+
+.footer-location-label,
+.footer-social > span {
+  margin-bottom: 8px;
+  color: #b18a5e !important;
+  font-size: .62rem !important;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.footer-social {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(217,189,152,.25);
+}
+
+.footer-social p {
+  margin-bottom: 12px;
+}
+
+.footer-social .footer-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #b18a5e;
+  color: #d9bd98;
+  font-weight: 700;
+}
+
+.footer-social .footer-link span {
+  font-size: 1rem;
+}
+
+.footer-bottom {
+  position: relative;
+  z-index: 1;
+  border-top: 1px solid rgba(217,189,152,.2);
+}
+
+.footer-bottom .container {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  color: #a9957e;
+  font-size: .7rem;
+  line-height: 1.6;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:800px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+
+  .footer-identity {
+    grid-column: 1 / -1;
+  }
+}
+
+@media(max-width:550px) {
+  .involve-inner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding-top: 45px;
+    padding-bottom: 40px;
+  }
+
+  .footer-identity {
+    grid-column: auto;
+  }
+
+  .footer-bottom .container {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .involve-inner .button,
+  .footer-navigation a,
+  .footer-contact a {
+    transition: none;
+  }
+}
