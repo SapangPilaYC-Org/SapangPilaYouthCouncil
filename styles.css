@@ -4263,8 +4263,8 @@ background: #493321;
   }
 
   .mosaic-photo,
-  .spy c-btn-primary,
-  .spy c-btn-secondary {
+  .spyc-btn-primary,
+  .spyc-btn-secondary {
     transition: none;
   }
 }
