@@ -4511,3 +4511,462 @@ background: #493321;
     transition: none;
   }
 }
+
+/* =========================================
+   SPYC HOME — RADIAL CENTERS HERO
+========================================= */
+
+.spyc-radial-hero {
+  --earth-dark: #35251d;
+  --earth-brown: #68432f;
+  --earth-terracotta: #a65f3e;
+  --earth-gold: #c69a58;
+  --earth-cream: #f5eddf;
+
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 95px 5% 45px;
+  color: var(--earth-cream);
+  background:
+    radial-gradient(ellipse at center, rgba(198,154,88,.17), transparent 42%),
+    linear-gradient(135deg, #35251d 0%, #503426 48%, #2b201b 100%);
+}
+
+/* Background patterns */
+
+.radial-bg-pattern {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  opacity: .13;
+  background-image:
+    repeating-linear-gradient(45deg, transparent 0 24px, #d8b77e 25px 26px, transparent 27px 48px),
+    repeating-linear-gradient(-45deg, transparent 0 24px, #d8b77e 25px 26px, transparent 27px 48px);
+  background-size: 70px 70px;
+  mask-image: linear-gradient(to bottom, black, transparent 90%);
+}
+
+.radial-bg-glow {
+  position: absolute;
+  z-index: -1;
+  width: 620px;
+  height: 620px;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: rgba(198,154,88,.12);
+  filter: blur(100px);
+  pointer-events: none;
+}
+
+.radial-decoration {
+  position: absolute;
+  width: 210px;
+  height: 210px;
+  border: 1px solid rgba(198,154,88,.25);
+  transform: rotate(45deg);
+  pointer-events: none;
+}
+
+.radial-decoration::before,
+.radial-decoration::after {
+  content: "";
+  position: absolute;
+  inset: 20px;
+  border: 1px solid rgba(198,154,88,.2);
+}
+
+.radial-decoration::after {
+  inset: 42px;
+}
+
+.radial-decoration-left {
+  top: 20%;
+  left: -145px;
+}
+
+.radial-decoration-right {
+  right: -145px;
+  bottom: 10%;
+}
+
+/* Intro heading */
+
+.radial-intro {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.radial-overline {
+  display: inline-block;
+  margin-bottom: 17px;
+  color: var(--earth-gold);
+  font-size: .76rem;
+  font-weight: 800;
+  letter-spacing: .24em;
+}
+
+.radial-intro h1 {
+  margin: 0;
+  color: var(--earth-cream);
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  font-weight: 900;
+  line-height: 1.08;
+  letter-spacing: -.045em;
+}
+
+.radial-intro h1 span {
+  color: var(--earth-gold);
+}
+
+.radial-intro p {
+  margin: 18px 0 0;
+  color: rgba(245,237,223,.76);
+  font-size: 1rem;
+  letter-spacing: .04em;
+}
+
+/* Main three-column composition */
+
+.radial-composition {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(250px, 390px) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(20px, 4vw, 65px);
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+/* Center lists */
+
+.radial-center-list {
+  display: flex;
+  flex-direction: column;
+  gap: 19px;
+}
+
+.radial-center {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  padding: 11px 13px;
+  border: 1px solid rgba(220,190,145,.2);
+  border-radius: 12px;
+  background: rgba(255,246,230,.055);
+  backdrop-filter: blur(8px);
+  transition: transform .25s ease, background .25s ease, border-color .25s ease;
+}
+
+.radial-center:hover {
+  transform: translateY(-4px);
+  border-color: rgba(198,154,88,.7);
+  background: rgba(255,246,230,.11);
+}
+
+.radial-center img {
+  display: block;
+  flex: 0 0 72px;
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+  border-radius: 9px;
+  background: rgba(255,255,255,.94);
+  padding: 4px;
+}
+
+.radial-center h3 {
+  margin: 3px 0 0;
+  color: var(--earth-cream);
+  font-size: clamp(.8rem, 1.15vw, 1rem);
+  font-weight: 750;
+  line-height: 1.25;
+}
+
+.radial-center div span {
+  color: var(--earth-gold);
+  font-size: .68rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+}
+
+.radial-left .radial-center {
+  flex-direction: row-reverse;
+  text-align: right;
+}
+
+/* SPYC centerpiece */
+
+.radial-centerpiece {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 30px 12px;
+}
+
+.radial-orbit {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border: 1px solid rgba(198,154,88,.38);
+  border-radius: 50%;
+  transform: translate(-50%, -55%);
+  pointer-events: none;
+}
+
+.orbit-one {
+  width: 310px;
+  height: 310px;
+}
+
+.orbit-two {
+  width: 365px;
+  height: 365px;
+  border-style: dashed;
+  opacity: .55;
+}
+
+.radial-logo-frame {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: clamp(175px, 19vw, 245px);
+  aspect-ratio: 1;
+  padding: 15px;
+  border: 5px solid var(--earth-gold);
+  border-radius: 50%;
+  background: var(--earth-cream);
+  box-shadow:
+    0 0 0 10px rgba(198,154,88,.12),
+    0 18px 55px rgba(0,0,0,.35);
+}
+
+.radial-logo-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+.radial-established {
+  position: relative;
+  z-index: 1;
+  margin-top: 28px;
+  color: var(--earth-gold);
+  font-size: .72rem;
+  font-weight: 800;
+  letter-spacing: .2em;
+}
+
+.radial-center-title {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  margin-top: 8px;
+}
+
+.radial-center-title strong {
+  color: var(--earth-cream);
+  font-size: 2.6rem;
+  font-weight: 950;
+  letter-spacing: .08em;
+  line-height: 1;
+}
+
+.radial-center-title span {
+  margin-top: 7px;
+  color: rgba(245,237,223,.8);
+  font-size: .68rem;
+  font-weight: 800;
+  letter-spacing: .13em;
+}
+
+.radial-tagline {
+  position: relative;
+  z-index: 1;
+  margin-top: 17px;
+  padding: 9px 15px;
+  border: 1px solid rgba(198,154,88,.55);
+  border-radius: 30px;
+  color: var(--earth-gold);
+  font-size: .68rem;
+  font-weight: 900;
+  letter-spacing: .12em;
+}
+
+/* Bottom identity line */
+
+.radial-bottom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 22px;
+  margin-top: 55px;
+  color: rgba(245,237,223,.7);
+  font-size: .7rem;
+  font-weight: 800;
+  letter-spacing: .2em;
+}
+
+.radial-bottom-symbol {
+  color: var(--earth-gold);
+  font-size: 1.25rem;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .spyc-radial-hero {
+    padding: 75px 4% 40px;
+  }
+
+  .radial-composition {
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+  }
+
+  .radial-centerpiece {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    margin-bottom: 20px;
+  }
+
+  .radial-left {
+    grid-column: 1;
+  }
+
+  .radial-right {
+    grid-column: 2;
+  }
+
+  .radial-left .radial-center {
+    flex-direction: row;
+    text-align: left;
+  }
+
+  .radial-center img {
+    flex-basis: 62px;
+    width: 62px;
+    height: 62px;
+  }
+
+  .orbit-one {
+    width: 280px;
+    height: 280px;
+  }
+
+  .orbit-two {
+    width: 325px;
+    height: 325px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .spyc-radial-hero {
+    padding: 65px 18px 35px;
+  }
+
+  .radial-intro {
+    margin-bottom: 35px;
+  }
+
+  .radial-intro h1 {
+    font-size: clamp(2rem, 9vw, 3rem);
+  }
+
+  .radial-intro p {
+    font-size: .88rem;
+  }
+
+  .radial-composition {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .radial-centerpiece {
+    order: 0;
+    width: 100%;
+    margin: 0 0 12px;
+  }
+
+  .radial-left,
+  .radial-right {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    gap: 10px;
+  }
+
+  .radial-center {
+    flex-direction: column !important;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-height: 130px;
+    padding: 10px 6px;
+    text-align: center !important;
+  }
+
+  .radial-center img {
+    flex: 0 0 58px;
+    width: 58px;
+    height: 58px;
+  }
+
+  .radial-center h3 {
+    font-size: .75rem;
+  }
+
+  .radial-center div span {
+    font-size: .6rem;
+  }
+
+  .radial-logo-frame {
+    width: 175px;
+  }
+
+  .orbit-one {
+    width: 230px;
+    height: 230px;
+  }
+
+  .orbit-two {
+    width: 270px;
+    height: 270px;
+  }
+
+  .radial-center-title strong {
+    font-size: 2.2rem;
+  }
+
+  .radial-tagline {
+    font-size: .58rem;
+    letter-spacing: .08em;
+  }
+
+  .radial-bottom {
+    gap: 10px;
+    margin-top: 35px;
+    font-size: .56rem;
+    letter-spacing: .12em;
+  }
+
+  .radial-decoration {
+    opacity: .35;
+  }
+}
