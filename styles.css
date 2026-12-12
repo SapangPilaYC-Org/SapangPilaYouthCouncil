@@ -1979,3 +1979,84 @@ background: #493321;
     transition: none;
   }
 }
+
+/* SPYC HERITAGE IDENTITY BANNER */
+
+.spyc-heritage-banner {
+  position: relative;
+  overflow: hidden;
+  padding: 65px 25px;
+  background: #493321;
+  color: #fbf7f0;
+  text-align: center;
+}
+
+.heritage-pattern {
+  height: 25px;
+  width: 100%;
+  position: absolute;
+  left: 0;
+  top: 0;
+  background-color: #493321;
+  background-image:
+    repeating-linear-gradient(
+      45deg,
+      transparent 0 9px,
+      #b18a5e 9px 11px,
+      transparent 11px 20px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      transparent 0 9px,
+      #eadcc8 9px 11px,
+      transparent 11px 20px
+    );
+  opacity: .75;
+}
+
+.heritage-pattern-bottom {
+  top: auto;
+  bottom: 0;
+}
+
+.heritage-banner-content {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.heritage-banner-content > span {
+  color: #d9bd98;
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.heritage-banner-content h2 {
+  margin: 22px 0 15px;
+  color: #fbf7f0;
+  font-family: Georgia, serif;
+  font-size: clamp(1.6rem, 4vw, 3rem);
+  line-height: 1.3;
+}
+
+.heritage-banner-content p {
+  color: #eadcc8;
+  font-size: .95rem;
+  line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+  .spyc-heritage-banner {
+    padding: 55px 15px;
+  }
+
+  .heritage-banner-content h2 {
+    font-size: 1.55rem;
+  }
+
+  .heritage-banner-content > span {
+    font-size: .6rem;
+    letter-spacing: 2px;
+  }
+}
