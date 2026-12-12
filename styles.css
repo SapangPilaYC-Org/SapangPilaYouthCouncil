@@ -4268,3 +4268,246 @@ background: #493321;
     transition: none;
   }
 }
+
+/* ==========================================
+   SPYC — 10 CENTERS OF PARTICIPATION
+========================================== */
+
+.centers-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 110px 5.5% 120px;
+  background:
+    radial-gradient(ellipse at 10% 15%, rgba(190,145,83,.15), transparent 32%),
+    radial-gradient(ellipse at 90% 85%, rgba(166,95,67,.12), transparent 35%),
+    #f4ecdf;
+  color: #402719;
+}
+
+.centers-section::before,
+.centers-section::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 360px;
+  height: 360px;
+  border: 1px solid rgba(118,88,63,.18);
+  transform: rotate(45deg);
+  pointer-events: none;
+}
+
+.centers-section::before {
+  top: -230px;
+  left: -170px;
+  box-shadow:
+    0 0 0 18px rgba(118,88,63,.035),
+    0 0 0 38px rgba(118,88,63,.035);
+}
+
+.centers-section::after {
+  right: -200px;
+  bottom: -240px;
+  box-shadow:
+    0 0 0 18px rgba(118,88,63,.035),
+    0 0 0 38px rgba(118,88,63,.035);
+}
+
+.centers-container {
+  width: min(1350px, 100%);
+  margin: auto;
+}
+
+.centers-heading {
+  max-width: 760px;
+  margin: 0 auto 65px;
+  text-align: center;
+}
+
+.centers-heading img {
+  display: block;
+  width: 86px;
+  height: 86px;
+  object-fit: contain;
+  margin: 0 auto 24px;
+  filter: drop-shadow(0 7px 10px rgba(64,39,25,.13));
+}
+
+.centers-heading .eyebrow {
+  margin-bottom: 13px;
+  color: #a65f43;
+  font-size: .7rem;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.centers-heading h2 {
+  margin: 0;
+  color: #402719;
+  font-family: Georgia, serif;
+  font-size: clamp(2.3rem, 4.5vw, 4rem);
+  line-height: 1.1;
+  letter-spacing: -1.5px;
+}
+
+.centers-heading h2 span {
+  color: #a65f43;
+}
+
+.centers-heading > p:last-child {
+  max-width: 590px;
+  margin: 20px auto 0;
+  color: #75685a;
+  font-size: .98rem;
+  line-height: 1.8;
+}
+
+/* CENTER GRID */
+
+.centers-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.center-item {
+  position: relative;
+  min-height: 255px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 27px 16px 25px;
+  overflow: hidden;
+  background: rgba(255,252,246,.83);
+  border: 1px solid rgba(145,112,77,.22);
+  box-shadow: 0 8px 25px rgba(64,39,25,.045);
+  text-align: center;
+  transition: transform .35s ease, box-shadow .35s ease,
+              background .35s ease;
+}
+
+.center-item::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, #a65f43, #d3ad63, #76583f);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform .35s ease;
+}
+
+.center-item:hover {
+  transform: translateY(-8px);
+  background: #fffaf1;
+  box-shadow: 0 18px 35px rgba(64,39,25,.12);
+}
+
+.center-item:hover::before {
+  transform: scaleX(1);
+}
+
+.center-item img {
+  display: block;
+  width: 125px;
+  height: 125px;
+  object-fit: contain;
+  margin-bottom: 15px;
+  transition: transform .35s ease;
+}
+
+.center-item:hover img {
+  transform: scale(1.07);
+}
+
+.center-item > span {
+  margin-bottom: 7px;
+  color: #a65f43;
+  font-size: .65rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.center-item h3 {
+  max-width: 190px;
+  margin: 0;
+  color: #493321;
+  font-family: Georgia, serif;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+/* TABLET */
+
+@media (max-width: 1050px) {
+  .centers-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 17px;
+  }
+
+  .center-item {
+    min-height: 235px;
+  }
+
+  .center-item img {
+    width: 112px;
+    height: 112px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .centers-section {
+    padding: 75px 18px 85px;
+  }
+
+  .centers-heading {
+    margin-bottom: 40px;
+  }
+
+  .centers-heading img {
+    width: 72px;
+    height: 72px;
+  }
+
+  .centers-heading h2 {
+    font-size: 2.35rem;
+  }
+
+  .centers-heading > p:last-child {
+    font-size: .88rem;
+  }
+
+  .centers-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .center-item {
+    min-height: 190px;
+    padding: 18px 9px;
+  }
+
+  .center-item img {
+    width: 90px;
+    height: 90px;
+    margin-bottom: 11px;
+  }
+
+  .center-item h3 {
+    font-size: .85rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .center-item,
+  .center-item img,
+  .center-item::before {
+    transition: none;
+  }
+}
