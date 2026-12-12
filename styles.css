@@ -1439,3 +1439,95 @@ background: #493321;
     transition: none;
   }
 }
+
+
+:root {
+  --spyc-brown: #493321;
+  --spyc-dark: #211b17;
+  --spyc-cream: #fbf7f0;
+  --spyc-beige: #eadcc8;
+  --spyc-gold: #b18a5e;
+  --spyc-terracotta: #a65f43;
+}
+
+/* Subtle woven background */
+.spyc-hero {
+  position: relative;
+  isolation: isolate;
+  background-color: #f3eee4;
+  background-image:
+    repeating-linear-gradient(
+      45deg,
+      rgba(118, 88, 63, .045) 0,
+      rgba(118, 88, 63, .045) 1px,
+      transparent 1px,
+      transparent 12px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(177, 138, 94, .055) 0,
+      rgba(177, 138, 94, .055) 1px,
+      transparent 1px,
+      transparent 12px
+    ),
+    radial-gradient(
+      circle at 80% 20%,
+      rgba(177, 138, 94, .15),
+      transparent 35%
+    );
+}
+
+/* Heritage-inspired photo frame */
+.spyc-photo-main {
+  border: 5px solid var(--spyc-cream);
+  outline: 1px solid rgba(73, 51, 33, .25);
+  outline-offset: 5px;
+}
+
+/* Geometric accent on hero label */
+.spyc-hero-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.spyc-hero-label::before {
+  content: "";
+  width: 11px;
+  height: 11px;
+  background: var(--spyc-terracotta);
+  transform: rotate(45deg);
+}
+
+/* Woven-style divider */
+.spyc-hero-bottom {
+  position: relative;
+  border-top: 1px solid rgba(73, 51, 33, .25);
+  padding-top: 18px;
+}
+
+.spyc-hero-bottom::before {
+  content: "";
+  position: absolute;
+  top: -3px;
+  left: 0;
+  width: 65px;
+  height: 5px;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--spyc-gold) 0 5px,
+    transparent 5px 8px
+  );
+}
+
+/* Decorative geometric detail */
+.spyc-visual-tag {
+  border: 1px solid rgba(234, 220, 200, .55);
+  letter-spacing: 1.5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spyc-photo-main {
+    transition: none;
+  }
+}
