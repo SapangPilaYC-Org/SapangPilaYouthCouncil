@@ -5493,3 +5493,80 @@ background: #493321;
     height: 43px;
   }
 }
+
+
+/* =========================================
+   SPYC HERO — LOGO SIZE & EVEN BANIG PATTERN
+========================================= */
+
+/* Replace uneven background pattern with a seamless tile */
+
+.new-hero-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23d8b77e' stroke-opacity='.25' stroke-width='1.2'%3E%3Cpath d='M0 0L32 32L64 0M0 64L32 32L64 64M0 0L0 64M64 0L64 64'/%3E%3Cpath d='M16 0L48 32L16 64M48 0L16 32L48 64' stroke-opacity='.12'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 64px 64px;
+  opacity: 1;
+}
+
+/* Prevent old hero decorative patterns from overlapping */
+
+.spyc-new-hero::before,
+.spyc-new-hero::after {
+  background-image: none;
+}
+
+/* Make the central SPYC logo more prominent */
+
+.orbit-center-logo {
+  width: 46%;
+  padding: 11px;
+  border-width: 5px;
+}
+
+/* Give the circular arrangement more breathing room */
+
+.centers-orbit {
+  overflow: visible;
+}
+
+.orbit-center {
+  width: 13%;
+}
+
+/* Keep all ten logos comfortably inside the orbit */
+
+.center-01 { top: 9%;  left: 50%; }
+.center-02 { top: 17%; left: 76%; }
+.center-03 { top: 38%; left: 91%; }
+.center-04 { top: 62%; left: 91%; }
+.center-05 { top: 83%; left: 76%; }
+.center-06 { top: 83%; left: 24%; }
+.center-07 { top: 62%; left: 9%; }
+.center-08 { top: 38%; left: 9%; }
+.center-09 { top: 17%; left: 24%; }
+.center-10 { top: 91%; left: 50%; }
+
+/* Mobile adjustments */
+
+@media (max-width: 600px) {
+  .orbit-center-logo {
+    width: 45%;
+    padding: 6px;
+    border-width: 3px;
+  }
+
+  .orbit-center {
+    width: 13.5%;
+  }
+
+  .center-01 { top: 9%;  left: 50%; }
+  .center-02 { top: 17%; left: 76%; }
+  .center-03 { top: 38%; left: 91%; }
+  .center-04 { top: 62%; left: 91%; }
+  .center-05 { top: 83%; left: 76%; }
+  .center-06 { top: 83%; left: 24%; }
+  .center-07 { top: 62%; left: 9%; }
+  .center-08 { top: 38%; left: 9%; }
+  .center-09 { top: 17%; left: 24%; }
+  .center-10 { top: 91%; left: 50%; }
+}
