@@ -1753,3 +1753,229 @@ background: #493321;
     opacity: .45;
   }
 }
+
+/* SPYC MOMENTS — FILIPINO HERITAGE PHOTO GALLERY */
+
+.moments-section {
+  background: #fbf7f0;
+  position: relative;
+  overflow: hidden;
+}
+
+.moments-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 30px;
+  margin-bottom: 42px;
+}
+
+.moments-heading h2 {
+  color: #493321;
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  line-height: .98;
+  margin-bottom: 18px;
+}
+
+.moments-heading h2 span {
+  color: #a65f43;
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.moments-heading > div:first-child > p:last-child {
+  max-width: 570px;
+  color: #70665c;
+  line-height: 1.8;
+}
+
+.moments-heading-mark {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 125px;
+  height: 125px;
+  border: 1px solid #b18a5e;
+  outline: 1px solid #b18a5e;
+  outline-offset: 5px;
+  transform: rotate(3deg);
+  color: #493321;
+}
+
+.moments-heading-mark span {
+  font-size: .58rem;
+  letter-spacing: 1.5px;
+}
+
+.moments-heading-mark strong {
+  font-family: Georgia, serif;
+  font-size: 2rem;
+}
+
+.moments-gallery {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  grid-template-rows: 260px 220px;
+  gap: 18px;
+}
+
+.moment-feature,
+.moment-secondary,
+.moment-tertiary {
+  position: relative;
+  overflow: hidden;
+  border: 5px solid #eadcc8;
+  outline: 1px solid #b18a5e;
+  outline-offset: -1px;
+  background: #493321;
+}
+
+.moment-feature {
+  grid-row: span 2;
+}
+
+.moment-feature img,
+.moment-secondary img,
+.moment-tertiary img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform .6s ease;
+}
+
+.moment-feature:hover img,
+.moment-secondary:hover img,
+.moment-tertiary:hover img {
+  transform: scale(1.06);
+}
+
+.moment-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 30px;
+  color: #fff;
+  background: linear-gradient(
+    transparent 35%,
+    rgba(33, 27, 23, .85)
+  );
+}
+
+.moment-overlay span,
+.moment-caption span {
+  font-size: .67rem;
+  letter-spacing: 1.8px;
+  font-weight: 700;
+}
+
+.moment-overlay h3 {
+  margin-top: 10px;
+  font-family: Georgia, serif;
+  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  line-height: 1.1;
+}
+
+.moment-caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 20px;
+  color: #fff;
+  background: linear-gradient(
+    transparent,
+    rgba(33, 27, 23, .88)
+  );
+}
+
+.moment-caption h3 {
+  margin-top: 6px;
+  font-size: 1.1rem;
+}
+
+.moments-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 25px;
+  padding-top: 18px;
+  border-top: 1px solid #d9c9b5;
+  color: #76583f;
+  font-size: .68rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+@media (max-width: 700px) {
+  .moments-heading {
+    align-items: flex-start;
+  }
+
+  .moments-heading-mark {
+    width: 85px;
+    height: 85px;
+  }
+
+  .moments-heading-mark strong {
+    font-size: 1.4rem;
+  }
+
+  .moments-gallery {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 260px 190px;
+  }
+
+  .moment-feature {
+    grid-column: span 2;
+    grid-row: auto;
+  }
+
+  .moment-overlay {
+    padding: 20px;
+  }
+
+  .moment-caption {
+    padding: 12px;
+  }
+
+  .moment-caption h3 {
+    font-size: .9rem;
+  }
+}
+
+@media (max-width: 440px) {
+  .moments-heading {
+    flex-direction: column;
+  }
+
+  .moments-heading-mark {
+    align-self: flex-end;
+  }
+
+  .moments-gallery {
+    grid-template-columns: 1fr;
+    grid-template-rows: 270px 220px 220px;
+  }
+
+  .moment-feature {
+    grid-column: auto;
+  }
+
+  .moments-footer {
+    flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .moment-feature img,
+  .moment-secondary img,
+  .moment-tertiary img {
+    transition: none;
+  }
+}
