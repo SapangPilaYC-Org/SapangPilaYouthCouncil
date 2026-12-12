@@ -2751,3 +2751,242 @@ background: #493321;
     transition: none;
   }
 }
+
+/* SPYC NEWS — EDITORIAL HERITAGE DESIGN */
+
+.news-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 38px;
+}
+
+.news-heading > div:first-child {
+  max-width: 700px;
+}
+
+.news-heading h2 {
+  color: #493321;
+  font-family: Georgia, serif;
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  line-height: 1.1;
+}
+
+.news-heading h2 span {
+  color: #a65f43;
+  font-style: italic;
+}
+
+.news-heading-mark {
+  width: 125px;
+  height: 125px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid #b18a5e;
+  outline: 1px solid #b18a5e;
+  outline-offset: 5px;
+  color: #76583f;
+  transform: rotate(3deg);
+}
+
+.news-heading-mark span {
+  font-size: .55rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.news-heading-mark strong {
+  font-family: Georgia, serif;
+  font-size: 2rem;
+  letter-spacing: 2px;
+}
+
+.news-feature {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 350px;
+  overflow: hidden;
+  background: #fbf7f0;
+  border: 1px solid #d9c9b5;
+  box-shadow: 0 15px 35px rgba(73,51,33,.08);
+}
+
+.news-feature-art {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  min-height: 350px;
+  padding: 35px;
+  background: #493321;
+  color: #fbf7f0;
+}
+
+.news-art-pattern {
+  position: absolute;
+  inset: 0;
+  opacity: .2;
+  background-image:
+    repeating-linear-gradient(45deg, transparent 0 13px, #d9bd98 13px 15px, transparent 15px 27px),
+    repeating-linear-gradient(-45deg, transparent 0 13px, #b18a5e 13px 15px, transparent 15px 27px);
+  mask-image: linear-gradient(135deg, #000, transparent 90%);
+}
+
+.news-art-label {
+  position: absolute;
+  top: 25px;
+  left: 28px;
+  color: #d9bd98;
+  font-size: .65rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.news-art-title {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: center;
+}
+
+.news-art-title > span:first-child {
+  color: #d9bd98;
+  font-size: .7rem;
+  letter-spacing: 3px;
+}
+
+.news-art-title strong {
+  font-family: Georgia, serif;
+  font-size: clamp(2.5rem, 5vw, 4.2rem);
+  line-height: .95;
+}
+
+.news-art-title > span:last-child {
+  color: #eadcc8;
+  font-size: .55rem;
+  letter-spacing: 1.5px;
+}
+
+.news-art-number {
+  position: absolute;
+  right: 25px;
+  bottom: 12px;
+  color: rgba(234,220,200,.15);
+  font-family: Georgia, serif;
+  font-size: 5rem;
+}
+
+.news-feature-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(28px, 5vw, 55px);
+}
+
+.news-category {
+  color: #a65f43;
+  font-size: .65rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.news-feature-content h3 {
+  margin: 18px 0;
+  color: #493321;
+  font-family: Georgia, serif;
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  line-height: 1.15;
+}
+
+.news-feature-content p {
+  color: #70665c;
+  line-height: 1.9;
+  font-size: .95rem;
+}
+
+.news-feature-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-top: 30px;
+  padding-top: 18px;
+  border-top: 1px solid #d9c9b5;
+}
+
+.news-feature-footer > span:first-child {
+  color: #76583f;
+  font-size: .6rem;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.news-feature-symbol {
+  color: #a65f43;
+  font-size: 1.5rem;
+}
+
+.news-bottom-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 22px;
+  padding-top: 15px;
+  border-top: 3px double #b18a5e;
+  color: #76583f;
+  font-size: .62rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+@media(max-width:700px) {
+  .news-heading {
+    align-items: flex-start;
+  }
+
+  .news-heading-mark {
+    width: 85px;
+    height: 85px;
+  }
+
+  .news-heading-mark strong {
+    font-size: 1.4rem;
+  }
+
+  .news-heading-mark span {
+    font-size: .43rem;
+  }
+
+  .news-feature {
+    grid-template-columns: 1fr;
+  }
+
+  .news-feature-art {
+    min-height: 270px;
+  }
+
+  .news-bottom-line {
+    flex-direction: column;
+    font-size: .55rem;
+  }
+}
+
+@media(prefers-reduced-motion:no-preference) {
+  .news-feature {
+    transition: transform .3s ease, box-shadow .3s ease;
+  }
+
+  .news-feature:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 22px 40px rgba(73,51,33,.13);
+  }
+}
+
