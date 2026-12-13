@@ -6260,3 +6260,123 @@ header.site-header,
   background: #f5ecdf;
   margin: 5px;
 }
+
+
+/* =========================================
+   SPYC MOBILE HEADER & NAVIGATION FIX
+========================================= */
+
+@media (max-width: 768px) {
+
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  .topline {
+    font-size: 0.65rem;
+  }
+
+  .topline-inner {
+    padding: 6px 0;
+    gap: 10px;
+  }
+
+  .header-main,
+  .site-header .header-main {
+    min-height: 76px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    position: relative;
+    flex-wrap: nowrap;
+    gap: 12px;
+  }
+
+  .brand {
+    min-width: 0;
+    flex: 1;
+    gap: 10px;
+  }
+
+  .brand-mark,
+  .brand-logo {
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+  }
+
+  .brand-copy strong {
+    font-size: 0.76rem;
+  }
+
+  .brand-copy span {
+    font-size: 0.68rem;
+  }
+
+  .site-header .menu-toggle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    width: 43px;
+    height: 43px;
+    cursor: pointer;
+    position: relative;
+    z-index: 102;
+  }
+
+  .site-header .primary-nav {
+    display: none !important;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 10px 22px 18px;
+    background: #35251d !important;
+    border-top: 1px solid rgba(198, 154, 88, .4);
+    border-bottom: 2px solid #c69a58;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, .22);
+    z-index: 101;
+  }
+
+  .site-header .primary-nav.open {
+    display: flex !important;
+  }
+
+  .site-header .primary-nav a {
+    display: block;
+    width: 100%;
+    padding: 12px 5px;
+    font-size: 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, .10);
+  }
+
+  .site-header .primary-nav a:last-child {
+    border-bottom: 0;
+  }
+}
+
+@media (max-width: 420px) {
+
+  .container {
+    width: calc(100% - 30px);
+  }
+
+  .topline {
+    font-size: 0.58rem;
+  }
+
+  .brand-copy strong {
+    font-size: 0.68rem;
+  }
+
+  .brand-copy span {
+    font-size: 0.62rem;
+  }
+}
