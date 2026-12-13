@@ -6380,3 +6380,27 @@ header.site-header,
     font-size: 0.62rem;
   }
 }
+
+@media (max-width: 768px) {
+  .site-header .menu-toggle {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 5px !important;
+    width: 46px !important;
+    height: 46px !important;
+    padding: 8px !important;
+  }
+
+  .site-header .menu-toggle span {
+    display: block !important;
+    width: 23px !important;
+    height: 2px !important;
+    min-height: 2px !important;
+    background: #f5eddf !important;
+    border-radius: 2px;
+    margin: 0 !important;
+    opacity: 1 !important;
+  }
+}
